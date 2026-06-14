@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(ls -la \"$HOME/.claude/\" 2>/dev/null || echo \"No home .claude directory found\")",
+      "Read(//c/Users/12774/.claude/**)",
+      "Bash(claude --version)",
+      "Bash(claude plugin *)",
+      "Bash(rm -rf /tmp/superpowers /tmp/superpowers-zh 2>/dev/null; echo \"清理完成\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
